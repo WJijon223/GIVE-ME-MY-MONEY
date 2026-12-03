@@ -2,16 +2,14 @@
 
 ### The Halloween Debt Collection Agency
 
-A Python-powered expense-splitting application built to calculate exactly how much my family owes me from Halloweekend.
-
-Because apparently, being the family ATM is a thankless job.
+An expense-splitting program built in Python to calculate exactly how much my family owes me from Halloweekend.
 
 ## Features
 
 - **Expense Splitting:** Automatically divides shared expenses among participants.
 - **Debt Redistribution:** Reassigns one person's outstanding balance to designated people.
 - **Balance Tracking:** Calculates everyone's total amount owed.
-- **Financial Accountability:** No more "I'll pay you back later."
+- **Financial Accountability:** Self explainable.
 
 ## Tech Stack
 
@@ -62,3 +60,5 @@ uv run pytest
 3. Run the application.
 4. Review everyone's outstanding balance.
 5. Collect your money.
+
+**Now give me my money Claudio, Christopher, and Casey.**
