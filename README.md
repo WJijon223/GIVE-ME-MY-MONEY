@@ -1,4 +1,4 @@
-# GIVE ME MY MONEY 💸
+# GIVE ME MY MONEY
 
 ### The Halloween Debt Collection Agency
 
@@ -31,7 +31,7 @@ Because apparently, being the family ATM is a thankless job.
 1. Clone the repository:
 
    ```bash
-   git clone <YOUR_REPOSITORY_URL>
+   git clone https://github.com/WJijon223/GIVE-ME-MY-MONEY.git
    cd GIVE-ME-MY-MONEY
    ```
 
@@ -62,9 +62,3 @@ uv run pytest
 3. Run the application.
 4. Review everyone's outstanding balance.
 5. Collect your money.
-
-## Mission Statement
-
-We don't forget. We don't forgive. We collect.
-
-**Halloween was October 31st. The deadline to pay was November 1st.**
